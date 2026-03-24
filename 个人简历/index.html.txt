@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>徐坤 - 高端房产销售 个人主页</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#23272F',
+                        secondary: '#555F6D',
+                        tertiary: '#8A94A6',
+                        paper: '#FAF7F2',
+                        card: '#FFFFFF',
+                        accent: '#404752'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-balance {
+                text-wrap: balance;
+            }
+            .section-container {
+                @apply max-w-6xl mx-auto px-6 md:px-8 lg:px-12 w-full;
+            }
+            .card-shadow {
+                @apply shadow-sm hover:shadow-md transition-shadow duration-300;
+            }
+            .btn-primary {
+                @apply bg-primary text-white px-6 py-3 rounded-sm font-medium hover:bg-primary/90 transition-colors duration-300;
+            }
+            .btn-secondary {
+                @apply border border-primary text-primary px-6 py-3 rounded-sm font-medium hover:bg-primary/5 transition-colors duration-300;
+            }
+            .proof-item {
+                @apply flex flex-col gap-1;
+            }
+            .proof-value {
+                @apply text-2xl md:text-3xl font-bold text-primary;
+            }
+            .proof-label {
+                @apply text-tertiary text-sm md:text-base;
+            }
+        }
+        body {
+            background-color: var(--color-paper);
+            color: var(--color-primary);
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- 导航栏 -->
+    <header class="fixed top-0 left-0 w-full bg-paper/95 backdrop-blur-sm z-50 border-b border-tertiary/10">
+        <div class="section-container py-4 flex justify-between items-center">
+            <span class="font-semibold text-lg">徐坤</span>
+            <div class="gap-3 flex">
+                <a href="#contact" class="text-sm text-secondary hover:text-primary transition-colors">联系我</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Hero 区域 -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-28" id="hero">
+        <div class="section-container">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-8 space-y-8">
+                    <div class="space-y-3">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">徐坤</h1>
+                        <p class="text-2xl md:text-3xl text-secondary font-medium">高端房产销售 · 高净值客户服务专家</p>
+                    </div>
+                    <p class="text-lg md:text-xl text-secondary/90 max-w-3xl text-balance">
+                        13年B端大客户实战销售经验，以高端半导体行业的客户服务思维赋能豪宅交易，精准匹配高净值客户需求，实现专业服务与高效成交的双重价值
+                    </p>
+                    
+                    <!-- Hero Proof 模块 -->
+                    <div class="grid grid-cols-3 gap-4 md:gap-6 pt-2">
+                        <div class="proof-item">
+                            <span class="proof-value">13+</span>
+                            <span class="proof-label">大客户销售经验</span>
+                        </div>
+                        <div class="proof-item">
+                            <span class="proof-value">$134M+</span>
+                            <span class="proof-label">累计销售业绩</span>
+                        </div>
+                        <div class="proof-item">
+                            <span class="proof-value">深 圳</span>
+                            <span class="proof-label">本地深耕可全职</span>
+                        </div>
+                    </div>
+                    
+                    <!-- CTA 按钮 -->
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="#contact" class="btn-primary">
+                            <i class="fa fa-paper-plane-o mr-2"></i>立即沟通
+                        </a>
+                        <a href="#experience" class="btn-secondary">
+                            <i class="fa fa-briefcase mr-2"></i>查看履历
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-4 bg-card rounded-sm p-6 md:p-8 card-shadow">
+                    <div class="space-y-4">
+                        <h3 class="font-semibold text-lg border-b border-tertiary/20 pb-2">核心能力</h3>
+                        <ul class="space-y-3 text-secondary">
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-check-circle text-primary mt-1"></i>
+                                <span>高净值客户开发与长期维护</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-check-circle text-primary mt-1"></i>
+                                <span>高端产品谈判与成交逻辑落地</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-check-circle text-primary mt-1"></i>
+                                <span>跨行业快速学习与业务适配</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-check-circle text-primary mt-1"></i>
+                                <span>数据化客户分析与方案制定</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-check-circle text-primary mt-1"></i>
+                                <span>团队统筹与销售目标推进</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Proof Strip 区域 -->
+    <section class="py-12 bg-primary/5">
+        <div class="section-container">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 text-center">
+                <div class="proof-item">
+                    <span class="proof-value">TOP1</span>
+                    <span class="proof-label">任职企业行业地位</span>
+                </div>
+                <div class="proof-item">
+                    <span class="proof-value">50+</span>
+                    <span class="proof-label">头部品牌合作客户</span>
+                </div>
+                <div class="proof-item">
+                    <span class="proof-value">团队管理</span>
+                    <span class="proof-label">销售团队统筹经验</span>
+                </div>
+                <div class="proof-item">
+                    <span class="proof-value">AI工具</span>
+                    <span class="proof-label">智能办公高效赋能</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Featured Results / Selected Work 区域 -->
+    <section class="py-20" id="featured">
+        <div class="section-container">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">核心业绩成果</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                <!-- 成果卡片1 -->
+                <div class="bg-card rounded-sm p-6 md:p-7 card-shadow">
+                    <div class="text-primary/80 text-sm mb-3 font-medium">格科微电子 · 核心销售业绩</div>
+                    <h3 class="font-bold text-lg md:text-xl mb-4">高价值客户深度合作</h3>
+                    <p class="text-secondary mb-5">主导摄像头芯片品牌端推广，精准对接客户需求，制定差异化销售策略，大幅提升产品市场占有率。</p>
+                    <div class="space-y-2 text-sm">
+                        <p class="flex justify-between"><span class="text-tertiary">华勤合作业绩：</span><span class="font-semibold">$80M</span></p>
+                        <p class="flex justify-between"><span class="text-tertiary">中兴合作业绩：</span><span class="font-semibold">$6.4M</span></p>
+                        <p class="flex justify-between"><span class="text-tertiary">其他客户业绩：</span><span class="font-semibold">$48M</span></p>
+                        <p class="flex justify-between"><span class="text-tertiary">累计销售业绩：</span><span class="font-semibold text-primary">$134.4M</span></p>
+                    </div>
+                </div>
+
+                <!-- 成果卡片2 -->
+                <div class="bg-card rounded-sm p-6 md:p-7 card-shadow">
+                    <div class="text-primary/80 text-sm mb-3 font-medium">深圳芯视达 · 销售经理</div>
+                    <h3 class="font-bold text-lg md:text-xl mb-4">头部大客户开发与维护</h3>
+                    <p class="text-secondary mb-5">负责三星、OPPO、VIVO等头部企业大客户全流程对接，制定个性化合作方案，保障公司核心营收。</p>
+                    <div class="space-y-3 text-sm">
+                        <p class="flex items-start gap-2">
+                            <i class="fa fa-star text-primary mt-1"></i>
+                            <span>建立长期稳定合作关系，客户复购率持续提升</span>
+                        </p>
+                        <p class="flex items-start gap-2">
+                            <i class="fa fa-star text-primary mt-1"></i>
+                            <span>统筹销售团队，提升整体销售效率与成交率</span>
+                        </p>
+                        <p class="flex items-start gap-2">
+                            <i class="fa fa-star text-primary mt-1"></i>
+                            <span>精准行业洞察，动态调整销售策略保持竞争优势</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 成果卡片3 -->
+                <div class="bg-card rounded-sm p-6 md:p-7 card-shadow">
+                    <div class="text-primary/80 text-sm mb-3 font-medium">全职业生涯 · 能力沉淀</div>
+                    <h3 class="font-bold text-lg md:text-xl mb-4">高净值客户服务能力打造</h3>
+                    <p class="text-secondary mb-5">深耕半导体高端销售领域，积累丰富的高价值客户对接经验，形成标准化的客户服务与成交体系。</p>
+                    <div class="space-y-3 text-sm">
+                        <p class="flex items-start gap-2">
+                            <i class="fa fa-trophy text-primary mt-1"></i>
+                            <span>服务三星、海康、大华等50+头部品牌客户</span>
+                        </p>
+                        <p class="flex items-start gap-2">
+                            <i class="fa fa-trophy text-primary mt-1"></i>
+                            <span>跨行业跨界成功，从物流管理到销售经理的能力跃迁</span>
+                        </p>
+                        <p class="flex items-start gap-2">
+                            <i class="fa fa-trophy text-primary mt-1"></i>
+                            <span>掌握AI办公工具，实现数据化高效客户管理</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Experience 区域 -->
+    <section class="py-20 bg-primary/2" id="experience">
+        <div class="section-container">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">职业履历</h2>
+            <div class="space-y-10 max-w-4xl mx-auto">
+                <!-- 履历1 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                    <div class="md:col-span-3">
+                        <span class="text-tertiary font-medium">2023.02 - 2025.10</span>
+                    </div>
+                    <div class="md:col-span-9 bg-card p-6 rounded-sm card-shadow">
+                        <h3 class="font-bold text-xl mb-1">销售经理</h3>
+                        <p class="text-secondary mb-4">深圳芯视达图像传感有限公司</p>
+                        <ul class="space-y-2 text-secondary/90">
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>开发并维护三星、OPPO、VIVO、荣耀、闻泰等头部企业大客户，制定个性化合作方案</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>统筹内部销售团队日常管理，制定销售目标与执行计划，提升团队整体销售效率</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>实时关注行业动态与竞品信息，结合市场趋势调整销售策略，保障公司核心营收</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 履历2 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                    <div class="md:col-span-3">
+                        <span class="text-tertiary font-medium">2017.08 - 2022.09</span>
+                    </div>
+                    <div class="md:col-span-9 bg-card p-6 rounded-sm card-shadow">
+                        <h3 class="font-bold text-xl mb-1">销售工程师</h3>
+                        <p class="text-secondary mb-4">格科微电子深圳有限公司（摄像头芯片全球销量第一）</p>
+                        <ul class="space-y-2 text-secondary/90">
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>在品牌端、ODM端、方案端推广摄像头芯片产品，引导客户选型并完成打样调试全流程</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>调研客户项目与竞品动态，制定针对性推广策略，提升产品在品牌端的市场占有率</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>累计完成华勤$80M、中兴$6.4M、其他客户$48M的销售业绩，个人业绩突出</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 履历3 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                    <div class="md:col-span-3">
+                        <span class="text-tertiary font-medium">2015.10 - 2017.08</span>
+                    </div>
+                    <div class="md:col-span-9 bg-card p-6 rounded-sm card-shadow">
+                        <h3 class="font-bold text-xl mb-1">大客户销售</h3>
+                        <p class="text-secondary mb-4">富鸿有限公司（海力士第二大代理商）</p>
+                        <ul class="space-y-2 text-secondary/90">
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>推广海力士Memory、Sensor等半导体产品，对接海康、大华、神州电脑等核心客户</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>制定个性化销售计划并落地，高效完成销售指标，同时积极拓展新客户资源</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>建立完善客户档案体系，及时响应客户需求，提升客户满意度与复购率</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 履历4 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                    <div class="md:col-span-3">
+                        <span class="text-tertiary font-medium">2013.07 - 2015.10</span>
+                    </div>
+                    <div class="md:col-span-9 bg-card p-6 rounded-sm card-shadow">
+                        <h3 class="font-bold text-xl mb-1">销售工程师</h3>
+                        <p class="text-secondary mb-4">大联大商贸(深圳)有限公司-世平集团 / 深圳创捷科技有限公司</p>
+                        <ul class="space-y-2 text-secondary/90">
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>负责华南区域平板、IOT、手机市场客户开发，推广Intel、TI、TAOS等多品牌产品线</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>与创新诺亚舟、酷比魔方、西可等头部客户建立稳定合作关系，提升产品市场覆盖率</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-angle-right text-primary mt-1"></i>
+                                <span>关注新兴市场趋势，拓展可穿戴设备等新赛道潜在客户，积累丰富的B端销售经验</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. About 区域 -->
+    <section class="py-20" id="about">
+        <div class="section-container">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-3xl md:text-4xl font-bold">关于我</h2>
+                    <div class="space-y-4 text-secondary/90 text-lg">
+                        <p>
+                            本科毕业于长春大学物流管理专业，拥有<span class="font-semibold text-primary">13年+</span>半导体行业B端大客户销售经验，从销售工程师逐步成长为销售经理，实现了专业与职业的双重跃迁。
+                        </p>
+                        <p>
+                            长期对接三星、OPPO、VIVO、海康等头部品牌大客户，深谙<span class="font-semibold text-primary">高净值客户的沟通方式与服务需求</span>，擅长建立长期稳定的客户关系，具备成熟的谈判技巧与成交逻辑。
+                        </p>
+                        <p>
+                            拥有极强的<span class="font-semibold text-primary">跨行业学习能力与业务适配能力</span>，从物流管理跨界半导体销售并取得优异成绩，现计划深耕深圳豪宅销售领域，将多年高端销售经验与房产服务深度结合。
+                        </p>
+                        <p>
+                            熟悉深圳本地市场，具备数据化分析能力，能熟练使用Excel、PPT、ERP及Openclaw、Deepseek等AI工具辅助工作，以专业、高效、用心的服务理念，为豪宅客户提供优质的房产咨询与交易服务。
+                        </p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4 md:gap-6">
+                    <div class="bg-card p-6 rounded-sm card-shadow space-y-4">
+                        <h3 class="font-bold text-lg border-b border-tertiary/20 pb-2">核心优势</h3>
+                        <ul class="space-y-3 text-secondary">
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-check text-primary mt-1"></i>
+                                <span>高净值客户开发与维护</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-check text-primary mt-1"></i>
+                                <span>高端产品谈判成交能力</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-check text-primary mt-1"></i>
+                                <span>跨行业快速学习能力</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-check text-primary mt-1"></i>
+                                <span>深圳本地市场熟悉度</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-card p-6 rounded-sm card-shadow space-y-4">
+                        <h3 class="font-bold text-lg border-b border-tertiary/20 pb-2">技能掌握</h3>
+                        <ul class="space-y-3 text-secondary">
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-wrench text-primary mt-1"></i>
+                                <span>Office/ERP办公系统</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-wrench text-primary mt-1"></i>
+                                <span>AI办公工具（Openclaw/Deepseek/Kimi）</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-wrench text-primary mt-1"></i>
+                                <span>数据化客户分析</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa fa-wrench text-primary mt-1"></i>
+                                <span>销售团队统筹管理</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-card p-6 rounded-sm card-shadow space-y-4 col-span-2">
+                        <h3 class="font-bold text-lg border-b border-tertiary/20 pb-2">教育背景</h3>
+                        <div class="text-secondary">
+                            <p class="font-medium">长春大学</p>
+                            <p>物流管理 · 本科 | 2009.08 - 2013.06</p>
+                            <p class="mt-2">系统学习物流管理、市场营销等专业知识，具备扎实的逻辑分析与团队协作能力，为销售工作奠定坚实理论基础。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Contact 区域 -->
+    <section class="py-20 bg-primary/5" id="contact">
+        <div class="section-container">
+            <div class="max-w-3xl mx-auto text-center space-y-8">
+                <h2 class="text-3xl md:text-4xl font-bold">联系我</h2>
+                <p class="text-xl text-secondary/90 max-w-2xl mx-auto">
+                    期待加入光年宅邸团队，以13年高端销售经验赋能深圳豪宅销售，为高净值客户提供专业房产服务
+                </p>
+                <div class="bg-card p-8 md:p-10 rounded-sm card-shadow max-w-xl mx-auto">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-center gap-4 text-lg">
+                            <a href="tel:17748584296" class="flex items-center gap-2 text-primary hover:text-primary/80 transition-colors">
+                                <i class="fa fa-phone-square text-2xl"></i>
+                                <span>17748584296</span>
+                            </a>
+                            <a href="mailto:867649367@qq.com" class="flex items-center gap-2 text-primary hover:text-primary/80 transition-colors">
+                                <i class="fa fa-envelope-square text-2xl"></i>
+                                <span>867649367@qq.com</span>
+                            </a>
+                        </div>
+                        <div class="pt-4">
+                            <a href="tel:17748584296" class="btn-primary w-full block">
+                                <i class="fa fa-phone mr-2"></i>立即致电
+                            </a>
+                        </div>
+                        <p class="text-tertiary text-sm">
+                            工作地点：深圳 | 可全职入职 | 随时沟通
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="py-8 border-t border-tertiary/20">
+        <div class="section-container text-center text-tertiary">
+            <p>徐坤 - 高端房产销售 个人主页 © 2026</p>
+            <p class="text-sm mt-2">专注深圳豪宅销售 · 为高净值客户提供专业服务</p>
+        </div>
+    </footer>
+
+    <!-- 回到顶部 -->
+    <a href="#hero" class="fixed bottom-8 right-8 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary/90 transition-colors z-40">
+        <i class="fa fa-arrow-up"></i>
+    </a>
+
+    <script>
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-sm');
+            } else {
+                header.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
